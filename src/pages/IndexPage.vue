@@ -8,7 +8,7 @@
       <q-input
         filled
         v-model="name"
-        label="Your name *"
+        label="Your name(ชื่อ) *"
         hint="Name and surname"
         lazy-rules
         :rules="[ val => val && val.length > 0 || 'Please type something']"
@@ -17,14 +17,14 @@
         filled
         type="number"
         v-model="age"
-        label="Your age *"
+        label="Your age(อายุ)*"
         lazy-rules
         :rules="[
           val => val !== null && val !== '' || 'Please type your age',
           val => val > 0 && val < 100 || 'Please type a real age'
         ]"
       />
-      <q-toggle v-model="accept" label="I accept the license and terms" />
+      <q-toggle v-model="accept" label="I accept the license and terms (ฉันยอมรับเงื่อนไข)" />
       <div>
         <q-btn label="Submit" type="submit" color="primary"/>
         <q-btn label="Reset" type="reset" color="primary" flat class="q-ml-sm" />
